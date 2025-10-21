@@ -5,6 +5,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../models/ingredient.dart';
 import '../services/owned_ingredients_service.dart';
 import '../services/product_search_service.dart';
+import '../utils/api_config.dart';
 import '../widgets/ingredient_tile.dart';
 import 'product_list_screen.dart';
 import 'cart_screen.dart';
@@ -22,7 +23,8 @@ class _HomeScreenState extends State<HomeScreen> {
   late Future<List<Ingredient>> _ingredientsFuture;
   final OwnedIngredientsService _ownedService = OwnedIngredientsService();
   Set<String> _owned = {};
-  final ProductSearchService _searchService = ProductSearchService(base: 'http://10.0.2.2:3000'); // Android emulator default
+  final ProductSearchService _searchService = ProductSearchService(base: apiBase);
+ // Android emulator default
   final List _cart = [];
 
   @override

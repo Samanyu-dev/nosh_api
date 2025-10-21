@@ -63,7 +63,6 @@ flutter:
   assets:
     - assets/ingredients_table_json.json
     - assets/mock_walmart_results.json
-
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

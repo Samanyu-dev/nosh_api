@@ -1,4 +1,3 @@
-// lib/widgets/ingredient_tile.dart
 import 'package:flutter/material.dart';
 import '../models/ingredient.dart';
 
@@ -22,7 +21,9 @@ class IngredientTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListTile(
-      leading: CircleAvatar(child: Text(ingredient.name.isNotEmpty ? ingredient.name[0].toUpperCase() : '?')),
+      leading: CircleAvatar(
+        child: Text(ingredient.name.isNotEmpty ? ingredient.name[0].toUpperCase() : '?'),
+      ),
       title: Text(ingredient.name),
       subtitle: Text('${ingredient.ingredientType} • ${ingredient.displayUnit}'),
       trailing: Wrap(

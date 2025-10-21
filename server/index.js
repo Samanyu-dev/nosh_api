@@ -3,6 +3,7 @@ const express = require('express');
 const fs = require('fs');
 const path = require('path');
 const cors = require('cors');
+const orderRoute = require('./routes/orderRoute');
 const rateLimiter = require('./middlewares/ratelimiter');
 
 const searchRoute = require('./routes/searchRoute');
@@ -14,6 +15,7 @@ const LOG_PATH = path.join(__dirname, 'logs', 'access.log');
 
 // Middleware
 app.use(express.json({ limit: '1mb' }));
+app.use('/order', orderRoute);
 app.use(cors());
 app.use(rateLimiter);
 
